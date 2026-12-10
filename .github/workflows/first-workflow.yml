@@ -1,0 +1,26 @@
+
+name: My First GitHub Action
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Hello Rahul!"
+
+      - name: Display Message
+        run: echo "GitHub Actions is working!"
+
+      - name: Check Repository
+        uses: actions/checkout@v6
+
+      - name: List Files
+        run: ls
+
+      - name: Success Message
+        run: echo "Workflow completed successfully!"
